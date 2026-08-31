@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "githubprofileapi",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "CACHE",
+      "id": "68d35a5eef3744b9820b67bec0574b0f"
+    }
+  ],
+  "vars": {
+    "SOURCE_URL": "https://github.com/jshmlnd?tab=repositories"
+  }
+}
